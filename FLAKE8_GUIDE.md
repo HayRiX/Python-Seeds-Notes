@@ -1,4 +1,4 @@
-# 👮‍♂️ Flake8 Guide: The Code Police
+# Flake8 Guide: The Code Police
 
 ## 🧐 What is Flake8?
 **Flake8** is a command-line utility for checking Python code against coding style conventions. It is a "wrapper" that combines three tools into one:
